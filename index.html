@@ -284,6 +284,69 @@ footer p {
     padding: 60px 6%;
   }
 }
+/* JELAJAHI DIVISI */
+.division-section {
+  background: var(--green);
+  color: var(--cream);
+}
+
+.division-section .section-title h2 {
+  color: var(--gold);
+}
+
+.division-section .section-title p {
+  color: var(--cream);
+}
+
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.division-card {
+  display: block;
+  background: var(--green2);
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  padding: 24px 20px;
+  color: var(--cream);
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.division-card h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.division-card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.division-card span {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.division-card:hover {
+  background: var(--gold);
+  color: var(--green);
+  transform: translateY(-5px);
+}
+
+.division-card:hover h3,
+.division-card:hover span {
+  color: var(--green);
+}
+
+@media (max-width: 600px) {
+  .division-grid {
+    grid-template-columns: 1fr;
+  }
+  }
 </style>
 </head>
 
