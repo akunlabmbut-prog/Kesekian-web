@@ -1,0 +1,398 @@
+‎<!DOCTYPE html>
+‎<html lang="id">
+‎<head>
+‎<meta charset="UTF-8">
+‎<meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎<title>Divisi Bahasa | OSMA</title>
+‎
+‎<style>
+‎:root {
+‎  --green: #252d22;
+‎  --green2: #354332;
+‎  --gold: #c5a34b;
+‎  --cream: #f5f1e6;
+‎  --white: #fffefa;
+‎  --text: #292d25;
+‎}
+‎
+‎* {
+‎  margin: 0;
+‎  padding: 0;
+‎  box-sizing: border-box;
+‎}
+‎
+‎body {
+‎  font-family: Arial, sans-serif;
+‎  background: var(--cream);
+‎  color: var(--text);
+‎  line-height: 1.7;
+‎}
+‎
+‎header {
+‎  background: var(--green);
+‎  color: var(--cream);
+‎  padding: 22px 7%;
+‎  border-bottom: 4px solid var(--gold);
+‎}
+‎
+‎nav {
+‎  display: flex;
+‎  justify-content: space-between;
+‎  align-items: center;
+‎  gap: 15px;
+‎}
+‎
+‎.logo {
+‎  color: var(--gold);
+‎  font-size: 27px;
+‎  font-weight: bold;
+‎  letter-spacing: 3px;
+‎}
+‎
+‎.back {
+‎  color: var(--cream);
+‎  text-decoration: none;
+‎  border: 1px solid var(--gold);
+‎  padding: 8px 15px;
+‎  border-radius: 7px;
+‎}
+‎
+‎.hero {
+‎  background: var(--green);
+‎  color: var(--cream);
+‎  text-align: center;
+‎  padding: 75px 20px;
+‎  border-bottom: 5px solid var(--gold);
+‎}
+‎
+‎.hero small {
+‎  color: var(--gold);
+‎  letter-spacing: 3px;
+‎}
+‎
+‎.hero h1 {
+‎  font-size: 38px;
+‎  margin: 12px 0;
+‎}
+‎
+‎.hero p {
+‎  color: #ded8c8;
+‎}
+‎
+‎section {
+‎  padding: 55px 7%;
+‎}
+‎
+‎.section-title {
+‎  text-align: center;
+‎  margin-bottom: 30px;
+‎}
+‎
+‎.section-title h2 {
+‎  color: var(--green);
+‎  font-size: 27px;
+‎}
+‎
+‎.gold-line {
+‎  width: 65px;
+‎  height: 4px;
+‎  background: var(--gold);
+‎  margin: 12px auto;
+‎  border-radius: 5px;
+‎}
+‎
+‎.card {
+‎  background: var(--white);
+‎  border: 1px solid #e4dcc7;
+‎  border-bottom: 4px solid var(--gold);
+‎  border-radius: 14px;
+‎  padding: 25px;
+‎  margin-bottom: 20px;
+‎  box-shadow: 0 5px 15px #252d2210;
+‎}
+‎
+‎.card h3 {
+‎  color: var(--green);
+‎  margin-bottom: 12px;
+‎}
+‎
+‎.vision {
+‎  text-align: center;
+‎  font-size: 18px;
+‎}
+‎
+‎.grid {
+‎  display: grid;
+‎  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+‎  gap: 18px;
+‎}
+‎
+‎.member {
+‎ 
+‎/* KARTU KETUA /
+‎.member.ketua {
+‎  background: var(--green);
+‎  border: 1px solid var(--gold);
+‎  border-bottom: 4px solid var(--gold);
+‎  color: var(--cream);
+‎}
+‎
+‎.member.ketua .role,
+‎.member.ketua h3 {
+‎  color: var(--gold);
+‎}
+‎
+‎/ KARTU ANGGOTA /
+‎.member.anggota {
+‎  background: var(--gold);
+‎  border: 1px solid var(--green);
+‎  border-bottom: 4px solid var(--green);
+‎  color: var(--green);
+‎}
+‎
+‎.member.anggota .role,
+‎.member.anggota h3 {
+‎  color: var(--green);
+‎}
+‎ 
+‎  text-align: center;
+‎}
+‎
+‎.member .role {
+‎  color: #96752c;
+‎  font-size: 13px;
+‎  font-weight: bold;
+‎  letter-spacing: 1px;
+‎}
+‎
+‎.member h3 {
+‎  margin-top: 8px;
+‎}
+‎
+‎.number {
+‎  color: var(--gold);
+‎  font-size: 25px;
+‎  font-weight: bold;
+‎}
+‎
+‎.placeholder {
+‎  color: #77776b;
+‎  font-style: italic;
+‎}
+‎
+‎footer {
+‎  background: var(--green);
+‎  color: var(--cream);
+‎  text-align: center;
+‎  padding: 30px 15px;
+‎  border-top: 4px solid var(--gold);
+‎}
+‎
+‎footer span {
+‎  color: var(--gold);
+‎}
+‎
+‎@media (max-width: 600px) {
+‎  .hero h1 {
+‎    font-size: 29px;
+‎  }
+‎
+‎  section {
+‎    padding: 40px 6%;
+‎  }
+‎}
+‎
+‎/ MOTTO OSMA DAN DIVISI */
+‎.motto-box {
+‎  background: var(--green);
+‎  border: 1px solid var(--gold);
+‎  border-left: 4px solid var(--gold);
+‎  border-radius: 14px;
+‎  padding: 28px 22px;
+‎  margin: 35px auto;
+‎  text-align: center;
+‎  max-width: 850px;
+‎  box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+‎}
+‎
+‎.motto-label {
+‎  color: var(--gold);
+‎  font-size: 12px;
+‎  font-weight: bold;
+‎  letter-spacing: 3px;
+‎  margin-bottom: 14px;
+‎}
+‎
+‎.motto-box blockquote {
+‎  color: var(--cream);
+‎  font-size: 21px;
+‎  font-style: italic;
+‎  line-height: 1.7;
+‎  margin: 0;
+‎}
+‎
+‎.motto-box .motto-divider {
+‎  width: 45px;
+‎  height: 2px;
+‎  background: var(--gold);
+‎  margin: 18px auto 0;
+‎}
+‎
+‎@media (max-width: 600px) {
+‎  .motto-box {
+‎    padding: 23px 17px;
+‎  }
+‎
+‎  .motto-box blockquote {
+‎    font-size: 17px;
+‎  }
+‎  }
+‎            
+‎.member.ketua {
+‎  background: var(--green);
+‎  border: 1px solid var(--gold);
+‎  border-bottom: 4px solid var(--gold);
+‎  color: var(--cream);
+‎}
+‎
+‎.member.ketua .role,
+‎.member.ketua h3 {
+‎  color: var(--gold);
+‎}
+‎
+‎.member.anggota {
+‎  background: var(--gold);
+‎  border: 1px solid var(--green);
+‎  border-bottom: 4px solid var(--green);
+‎  color: var(--green);
+‎}
+‎
+‎.member.anggota .role,
+‎.member.anggota h3 {
+‎  color: var(--green);
+‎}
+‎</style>
+‎</head>
+‎
+‎<body>
+‎
+‎<header>
+‎  <nav>
+‎    <div class="logo">OSMA</div>
+‎    <a href="index.html" class="back">← Beranda</a>
+‎  </nav>
+‎</header>
+‎
+‎<div class="hero">
+‎  <small>MA'HAD AL WAFA</small>
+‎  <h1>Divisi Bahasa</h1>
+‎  <p>Organisasi Santri Ma'had Al Wafa</p>
+‎</div>
+‎
+‎<section>
+‎  <div class="section-title">
+‎    <h2>Profil Divisi</h2>
+‎    <div class="gold-line"></div>
+‎  </div>
+‎
+‎  <div class="card">
+‎    <p>
+‎      Divisi Bahasa merupakan bagian dari OSMA yang berfokus pada pengembangan kemampuan berbahasa santri serta membangun lingkungan pesantren yang komunikatif dan aktif dalam penggunaan bahasa.
+‎    </p>
+‎  </div>
+‎</section>
+‎
+‎<section>
+‎  <div class="section-title">
+‎    <h2>Visi dan Misi</h2>
+‎    <div class="gold-line"></div>
+‎  </div>
+‎
+‎  <div class="card vision">
+‎    <div class="number">01</div>
+‎    <h3>Visi</h3>
+‎    <p>
+‎      Terwujudnya santri yang memiliki kemampuan berbahasa baik, komunikatif, dan percaya diri dalam menggunakan bahasa.
+‎    </p>
+‎    <p class="placeholder">Draft sementara</p>
+‎  </div>
+‎
+‎  <div class="card">
+‎    <h3>Misi</h3>
+‎    <ol style="padding-left:22px">
+‎      <li>Meningkatkan kemampuan berbahasa santri.</li>
+‎      <li>Membiasakan penggunaan bahasa dalam kehidupan sehari-hari.</li>
+‎      <li>Membangun lingkungan pesantren yang aktif berbahasa.</li>
+‎      <li>Mengembangkan kreativitas dan kepercayaan diri santri dalam berkomunikasi.</li>
+‎    </ol>
+‎    <p class="placeholder">Draft sementara</p>
+‎  </div>
+‎</section>
+‎
+‎<section>
+‎  <div class="section-title">
+‎    <h2>Struktur Anggota</h2>
+‎    <div class="gold-line"></div>
+‎  </div>
+‎
+‎  <div class="grid">
+‎
+‎    <div class="card member ketua">
+‎      <div class="role">KETUA DIVISI</div>
+‎      <h3>Azzam Fadhlurrahman</h3>
+‎    </div>
+‎
+‎    <div class="card member anggota">
+‎      <div class="role">ANGGOTA</div>
+‎      <h3>Luqman Hakim Marzka</h3>
+‎    </div>
+‎
+‎    <div class="card member anggota">
+‎      <div class="role">ANGGOTA</div>
+‎      <h3>Aufa Ahza Alfahrezi</h3>
+‎    </div>
+‎
+‎    <div class="card member anggota">
+‎      <div class="role">ANGGOTA</div>
+‎      <h3>Muhammad Sakti Wiryawan</h3>
+‎    </div>
+‎
+‎    <div class="card member anggota">
+‎      <div class="role">ANGGOTA</div>
+‎      <h3>Ammar Raditya Kamil</h3>
+‎    </div>
+‎
+‎
+‎  </div>
+‎</section>
+‎
+‎<section>
+‎  <div class="section-title">
+‎    <h2>Program Kerja</h2>
+‎    <div class="gold-line"></div>
+‎  </div>
+‎
+‎  <div class="card">
+‎    <p class="placeholder">
+‎      Program kerja Divisi Bahasa akan ditambahkan
+‎      setelah ditetapkan oleh pengurus.
+‎    </p>
+‎  </div>
+‎  <div class="motto-box">
+‎  <div class="motto-label">MOTTO DIVISI BAHASA</div>
+‎  <blockquote>
+‎    Berbahasa dengan Percaya Diri, Berkarya dengan Komunikasi.
+‎  </blockquote>
+‎  <div class="motto-divider"></div>
+‎  </div>
+‎</section>
+‎
+‎<footer>
+‎  <h3><span>OSMA</span> | Divisi Bahasa</h3>
+‎  <p>Organisasi Santri Ma'had Al Wafa</p>
+‎  <p>© 2026 OSMA. All Rights Reserved.</p>
+‎</footer>
+‎
+‎</body>
+‎  </html>
+‎
